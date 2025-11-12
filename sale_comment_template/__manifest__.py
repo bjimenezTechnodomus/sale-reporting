@@ -12,7 +12,7 @@
     "website": "https://github.com/OCA/sale-reporting",
     "author": "Camptocamp, Tecnativa, Odoo Community Association (OCA)",
     "license": "AGPL-3",
-    "installable": True,
+    "installable": False,  # Disabled: depends on account_comment_template (not available in v17.0)
     "depends": [
         "sale",
         "account_comment_template",
